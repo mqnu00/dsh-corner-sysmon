@@ -1,0 +1,5 @@
+# dsh-corner-sysmon: one host row registering the Connection snapshot RPC.
+# The browser half is discovered from this package's dsh.client manifest.
+- insert:
+    - id: dsh-corner-sysmon
+      name: 'dsh-corner-sysmon'

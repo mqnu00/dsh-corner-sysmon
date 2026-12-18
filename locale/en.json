@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Corner system monitor",
+    "description": "Shows CPU and memory at the right end of the Web conversation status bar. Click CPU for power, temperature and per-core usage, or memory for used, cache, free and swap; the default 5-second refresh interval is configurable in Settings → System monitor."
+  }
+}

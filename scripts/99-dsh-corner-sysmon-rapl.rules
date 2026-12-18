@@ -1,0 +1,2 @@
+# dsh-corner-sysmon: let local monitoring read Intel RAPL energy counters (read-only).
+SUBSYSTEM=="powercap", ACTION=="add|change", TEST=="energy_uj", RUN+="/bin/chmod a+r /sys$devpath/energy_uj"
